@@ -1,8 +1,8 @@
-<img width="190" height="62" alt="image" src="https://github.com/user-attachments/assets/25be58b3-ca81-460d-ab05-f352de446a59" /># LinkedIn Data Analytics And Engagement Insights Dashboard
+# LinkedIn Data Analytics And Engagement Insights Dashboard
 Designed an interactive Tableau dashboard to analyze LinkedIn content performance, focusing on post engagement, views, actions, and audience interaction. The dashboard provides insights into top-performing posts, content topics, and optimal posting days to improve engagement strategy.
 
 ## Dataset Used
-<a href="https://github.com/Bajpai777/Tableau-LinkedIn-Data-Analytics-And-Engagement-Insights-Dashboard/blob/main/Linkedin_Data.xlsx">Excel Dataset</a> | <a href="https://github.com/Bajpai777/Tableau-LinkedIn-Data-Analytics-And-Engagement-Insights-Dashboard/blob/main/Tableau_Linkedin_dashboard.twbx">LinkedIn Analytics And Engagement Insights Dashboard Dataset</a>
+<a href="https://github.com/Bajpai777/Tableau-LinkedIn-Data-Analytics-And-Engagement-Insights-Dashboard/blob/main/Linkedin_Data.xlsx">Excel Dataset</a> | <a href="https://github.com/Bajpai777/Tableau-LinkedIn-Data-Analytics-And-Engagement-Insights-Dashboard/blob/main/Tableau_Linkedin_dashboard.twbx">LinkedIn Insights Dashboard Dataset</a>
 
 ## Sample Reports:
 1. Total Posts.
